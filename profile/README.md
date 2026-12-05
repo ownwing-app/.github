@@ -15,7 +15,7 @@
   <a href="https://github.com/ownwing-app/ownwing">Repository</a> ·
   <a href="https://ownwing.app/apps/">Store</a> ·
   <a href="https://discord.gg/jek3qUzUzv">Discord</a> ·
-  <a href="https://youtu.be/M4RVYS5DN8o">The film</a>
+  <a href="https://youtu.be/M4RVYS5DN8o">Introduction video</a>
 </p>
 
 ```bash
